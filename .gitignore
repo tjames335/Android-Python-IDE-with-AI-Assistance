@@ -1,0 +1,64 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.env
+debug.keystore
+*.jks
+*.keystore
+**/build/
+/apk/
+/backend/target/
+/backend/.env
+**/*service-account*.json
+**/credentials.json
+/.maven-cache/
+/backend/verification.log
+
+# Local tool directories and project metadata
+/.*/
+!/.github/
+/metadata.json
+*.p12
+*.dpapi
+*.pfx
+*.pem
+*.key
+
+# Google configuration
+/app/google-services.json
+
+# Internal reports and documentation archives
+/LOGIC_AUDIT.md
+/docs/Instructor/*.zip
+
+# Application packages and logs
+*.apk
+*.aab
+*.log
+
+# Python caches and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variants (keep example files)
+.env.*
+!.env.example
+
+# IDE settings
+.idea/
+.vscode/
